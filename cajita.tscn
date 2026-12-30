@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ccrnjkhqkgrq1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0owxi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_621ov"]
+albedo_color = Color(1, 0.11764706, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_thfg8"]
+material = SubResource("StandardMaterial3D_621ov")
+
+[node name="Cajita" type="StaticBody3D" unique_id=162871941]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1898846053]
+shape = SubResource("BoxShape3D_0owxi")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1715718581]
+mesh = SubResource("BoxMesh_thfg8")

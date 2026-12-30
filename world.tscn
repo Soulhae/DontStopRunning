@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://sgj2wdrirwy7"]
+
+[ext_resource type="PackedScene" uid="uid://yq208u26qf6b" path="res://player.tscn" id="1_f3sb7"]
+[ext_resource type="PackedScene" uid="uid://ccrnjkhqkgrq1" path="res://cajita.tscn" id="2_fj7yv"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_f3sb7"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_fj7yv"]
+sky_material = SubResource("ProceduralSkyMaterial_f3sb7")
+
+[sub_resource type="Environment" id="Environment_tlwt5"]
+background_mode = 2
+sky = SubResource("Sky_fj7yv")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gv5m4"]
+size = Vector3(50, 5, 200)
+
+[sub_resource type="BoxMesh" id="BoxMesh_f3sb7"]
+size = Vector3(50, 5, 200)
+
+[node name="World" type="Node3D" unique_id=286936063]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1124157804]
+environment = SubResource("Environment_tlwt5")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1229153485]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=764807100]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1814103364]
+shape = SubResource("BoxShape3D_gv5m4")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1177576020]
+mesh = SubResource("BoxMesh_f3sb7")
+
+[node name="Player" parent="." unique_id=722405113 instance=ExtResource("1_f3sb7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9353304, 27.900002)
+
+[node name="Cajita" parent="." unique_id=162871941 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 0)
+
+[node name="Cajita2" parent="." unique_id=1018189860 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 2)
+
+[node name="Cajita3" parent="." unique_id=53743130 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 4)
+
+[node name="Cajita4" parent="." unique_id=204125126 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 6)
+
+[node name="Cajita5" parent="." unique_id=1257069913 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 8)
+
+[node name="Cajita6" parent="." unique_id=1168320053 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 10)
+
+[node name="Cajita7" parent="." unique_id=1491954258 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 12)
+
+[node name="Cajita8" parent="." unique_id=1243156368 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 14)
+
+[node name="Cajita9" parent="." unique_id=1895668090 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 16)
+
+[node name="Cajita10" parent="." unique_id=1180045151 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 18)
+
+[node name="Cajita11" parent="." unique_id=1309041720 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 20)
+
+[node name="Cajita12" parent="." unique_id=78279520 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 22)
+
+[node name="Cajita13" parent="." unique_id=1802313468 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 24)
+
+[node name="Cajita14" parent="." unique_id=37085332 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 26)
+
+[node name="Cajita15" parent="." unique_id=1035710977 instance=ExtResource("2_fj7yv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9, 3.0152428, 28)
